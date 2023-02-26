@@ -54,7 +54,7 @@ Alberto Hidalgo García:
 
 1. [Game Design Document](1.-GDD)
 
-2. [(Tech Design Document](2.-UI)
+2. [Tech Design Document](2.-UI)
 
 3. [Production Plan](3.-Production Plan)
 
