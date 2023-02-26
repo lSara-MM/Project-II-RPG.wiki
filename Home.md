@@ -35,18 +35,16 @@
 
 ## Index
 
-1. [Game Design Document](1.-Game Design Document)
+1. [Game Design Document](1.-GameDesignDocument)
 
-2. [Tech Design Document](2.-Tech Design Document)
+2. [Tech Design Document](2.-TechDesignDocument)
 
-3. [Production Plan](3.-Production Plan)
+3. [Production Plan](3.-ProductionPlan)
 
-4. [GUI Design Document](4.-GUI Design Document)
+4. [GUI Design Document](4.-GUIDesignDocument)
  
-5. [Art Bible](5.-Art Bible)
+5. [Art Bible](5.-ArtBible)
 
-6. [Art Bible](6.-Art Bible)
+6. [Audio Bible](6.-AudioBible)
 
-7. [Audio Bible](7.-Audio Bible)
-
-8. [QA Workflow](8.-QA Workflow)
+7. [QA Workflow](7.-QAWorkflow)
