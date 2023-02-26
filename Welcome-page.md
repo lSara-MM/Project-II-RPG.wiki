@@ -4,9 +4,13 @@
 - The students involved (names and github accounts) and their responsibilities.
 - The index of sections.
 
+<br>
+
 ## Team members
 
 ![Group photo]()
+
+<br>
 
 Guillem Aixut Anderiz:
 * Team Lead & Manager
@@ -44,6 +48,7 @@ Alberto Hidalgo García:
 * Q&A
 * GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
+<br>
 ## Index
 
 1. [Game Design Document](1.-GDD)
