@@ -17,10 +17,13 @@
 | Team Lead & Manager | Product Owner | Art Design |  |  |
 | GitHub account: [Guillem Aixut](https://github.com/GuillemAixut) | GitHub account: [DonnoNonno](https://github.com/DonnoNonno) | GitHub account: [SoniaOL](https://github.com/SoniaOL) 
 
+<br>
 | Sara Qiao Martínez Mauri | Jose Antonio Tur Izquierdo | Andreu Miró Sabaté |
 |---|---|---|
 | UI design & code | Narrative & game design | Audio & Q&A |  |  |
 | GitHub account: [lSara-MM](https://github.com/lSara-MM) | GitHub account: [flishflash](https://github.com/flishflash) | GitHub account: [AndreuMiroSabate](https://github.com/AndreuMiroSabate)
+
+<br>
 
 | Eric Segovia Baena | Andreu Nosàs Soler | Alberto Hidalgo García |
 |---|---|---|
