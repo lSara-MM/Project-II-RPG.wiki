@@ -35,7 +35,7 @@
 
 ## Index
 
-1. [Game Design Document](1.-Game-Design-Document)
+1. [Game Design Document](*.-Game-Design-Document)
 
 2. [Tech Design Document](2.-Tech-Design-Document)
 
