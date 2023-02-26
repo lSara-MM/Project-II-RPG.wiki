@@ -18,6 +18,7 @@
 | GitHub account: [Guillem Aixut](https://github.com/GuillemAixut) | GitHub account: [DonnoNonno](https://github.com/DonnoNonno) | GitHub account: [SoniaOL](https://github.com/SoniaOL) 
 
 <br>
+
 | Sara Qiao Martínez Mauri | Jose Antonio Tur Izquierdo | Andreu Miró Sabaté |
 |---|---|---|
 | UI design & code | Narrative & game design | Audio & Q&A |  |  |
