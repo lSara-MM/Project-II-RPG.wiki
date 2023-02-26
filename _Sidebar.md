@@ -1,3 +1,5 @@
+♢ [Home](Home)
+
 **Game Design**
 ---
 ♢ [Game Design Document](♢-Game-Design-Document)
