@@ -12,41 +12,20 @@
 
 <br>
 
-Guillem Aixut Anderiz:
-* Team Lead & Manager
-* GitHub account: [Guillem Aixut](https://github.com/GuillemAixut)
+| Guillem Aixut Anderiz | Pau Garriga Brotons | Sonia Cristina Ojeda Lanz |
+|---|---|---|
+| Team Lead & Manager | Product Owner | Art Design |  |  |
+| GitHub account: [Guillem Aixut](https://github.com/GuillemAixut) | GitHub account: [DonnoNonno](https://github.com/DonnoNonno) | GitHub account: [SoniaOL](https://github.com/SoniaOL) 
 
-Pau Garriga Brotons
-* Product Owner
-* GitHub account: [DonnoNonno](https://github.com/DonnoNonno)
+| Sara Qiao Martínez Mauri | Jose Antonio Tur Izquierdo | Andreu Miró Sabaté |
+|---|---|---|
+| UI design & code | Narrative & game design | Audio & Q&A |  |  |
+| GitHub account: [lSara-MM](https://github.com/lSara-MM) | GitHub account: [flishflash](https://github.com/flishflash) | GitHub account: [AndreuMiroSabate](https://github.com/AndreuMiroSabate)
 
-Sonia Cristina Ojeda Lanz:
-* Art Design
-* GitHub account: [SoniaOL](https://github.com/SoniaOL)
-
-Sara Qiao Martínez Mauri: 
-* UI design & code
-* GitHub account: [lSara-MM](https://github.com/lSara-MM)
-
-Jose Antonio Tur Izquierdo:
-* Narrative
-* GitHub account: [flishflash](https://github.com/flishflash)
-
-Andreu Miró Sabaté:
-* Audio & Q&A
-* GitHub account: [AndreuMiroSabate](https://github.com/AndreuMiroSabate)
-
-Eric Segovia Baena:
-* Game design
-* GitHub account: [Icefenix7198](https://github.com/Icefenix7198)
-
-Andreu Nosàs Soler:
-* Q&A
-* GitHub account: [AndyCubico](https://github.com/AndyCubico)
-
-Alberto Hidalgo García:
-* Q&A
-* GitHub account: [TherimerTR](https://github.com/TheimerTR)
+| Eric Segovia Baena | Andreu Nosàs Soler | Alberto Hidalgo García |
+|---|---|---|
+| Game design | Q&A | Q&A |  |  |
+| GitHub account: [Icefenix7198](https://github.com/Icefenix7198) | GitHub account: [AndyCubico](https://github.com/AndyCubico) | GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
 <br>
 
