@@ -47,4 +47,4 @@
 
 6. [Audio Bible](♢-Audio-Bible)
 
-7. [QA Workflow](♢-QA-Workflow)
+7. [Q&A Workflow](♢-Q&A-Workflow)
