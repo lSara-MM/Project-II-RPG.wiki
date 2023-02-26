@@ -49,6 +49,7 @@ Alberto Hidalgo García:
 * GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
 <br>
+
 ## Index
 
 1. [Game Design Document](1.-GDD)
