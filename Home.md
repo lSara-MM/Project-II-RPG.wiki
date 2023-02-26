@@ -35,16 +35,16 @@
 
 # Index
 
-1. [Game Design Document]( ҉-Game-Design-Document)
+1. [Game Design Document](♢-Game-Design-Document)
 
-2. [Tech Design Document]( ҉-Tech-Design-Document)
+2. [Tech Design Document](♢-Tech-Design-Document)
 
-3. [Production Plan]( ҉-Production-Plan)
+3. [Production Plan](♢-Production-Plan)
 
-4. [GUI Design Document]( ҉-GUI-Design-Document)
+4. [GUI Design Document](♢-GUI-Design-Document)
  
-5. [Art Bible]( ҉-Art-Bible)
+5. [Art Bible](♢-Art-Bible)
 
-6. [Audio Bible]( ҉-Audio-Bible)
+6. [Audio Bible](♢-Audio-Bible)
 
-7. [QA Workflow]( ҉-QA-Workflow)
+7. [QA Workflow](♢-QA-Workflow)
