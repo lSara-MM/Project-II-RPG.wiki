@@ -35,9 +35,9 @@
 
 ## Index
 
-1. [Game Design Document](1.-GDD)
+1. [Game Design Document](1.-Game Design Document)
 
-2. [Tech Design Document](2.-TDD)
+2. [Tech Design Document](2.-Tech Design Document)
 
 3. [Production Plan](3.-Production Plan)
 
