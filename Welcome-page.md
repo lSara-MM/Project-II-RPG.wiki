@@ -25,7 +25,7 @@ Sara Qiao Martínez Mauri:
 * GitHub account: [lSara-MM](https://github.com/lSara-MM)
 
 Jose Antonio Tur Izquierdo:
-* Narrative & code
+* Narrative
 * GitHub account: [flishflash](https://github.com/flishflash)
 
 Andreu Miró Sabaté:
@@ -33,27 +33,31 @@ Andreu Miró Sabaté:
 * GitHub account: [AndreuMiroSabate](https://github.com/AndreuMiroSabate)
 
 Eric Segovia Baena:
-* Game design & code
+* Game design
 * GitHub account: [Icefenix7198](https://github.com/Icefenix7198)
 
 Andreu Nosàs Soler:
-* Code & Q&A
+* Q&A
 * GitHub account: [AndyCubico](https://github.com/AndyCubico)
 
 Alberto Hidalgo García:
-* Code & Q&A
+* Q&A
 * GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
 ## Index
 
-1. [General Analysis](1.-General-Analysis)
+1. [Game Design Document](1.-GDD)
 
-2. [Design](2.-Design)
+2. [(Tech Design Document](2.-UI)
 
-3. [UI](3.-UI)
+3. [Production Plan](3.-Production Plan)
 
-4. [Audio](4.-Audio)
+4. [GUI Design Document](4.-GUI Design Document)
+ 
+5. [Art Bible](5.-Art Bible)
 
-5. [Art](5.-Art)
+6. [Art Bible](6.-Art Bible)
 
-6. [References](6.-References)
+7. [Audio Bible](7.-Audio Bible)
+
+8. [QA Workflow](8.-QA Workflow)
