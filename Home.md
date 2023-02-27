@@ -21,7 +21,7 @@
 
 | Sara Qiao Martínez Mauri | Jose Antonio Tur Izquierdo | Andreu Miró Sabaté |
 |---|---|---|
-| UI design & code | Narrative & game design | Audio & Q&A |  |  |
+| UI design | Narrative & game design | Audio & Q&A |  |  |
 | GitHub account: [lSara-MM](https://github.com/lSara-MM) | GitHub account: [flishflash](https://github.com/flishflash) | GitHub account: [AndreuMiroSabate](https://github.com/AndreuMiroSabate)
 
 <br>
