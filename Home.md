@@ -28,7 +28,7 @@
 
 | Eric Segovia Baena | Andreu Nosàs Soler | Alberto Hidalgo García |
 |---|---|---|
-| Game design | Q&A | Q&A |  |  |
+| Game design | Code & Q&A | Code & Q&A |  |  |
 | GitHub account: [Icefenix7198](https://github.com/Icefenix7198) | GitHub account: [AndyCubico](https://github.com/AndyCubico) | GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
 <br>
