@@ -1,4 +1,4 @@
-# Audio Bible (porfa utilizad el mismo formato todos :D)
+# Audio Bible
 
 ## Introduction
 In the game you will be located in a fair, so the music will be principally inspired by the music that we listen to when we go to the fair in our town, but it will have a darker tone, to emphasize the fact that something is bad, and because the most important space of the game is a circus, the typical music of it. Also will appear music from the 50's, because the game is located in that time.
