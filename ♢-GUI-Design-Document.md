@@ -83,6 +83,9 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ![Github 5](https://user-images.githubusercontent.com/99950345/224710995-27ce3f12-a311-499c-9c3b-5dd0a4ff0023.png)
 
 # Map
+
+![Github 6](https://user-images.githubusercontent.com/99950345/224712625-d52abe9d-2f9a-4a25-9dae-8afbc9637838.png)
+
 # Settings
 # Dialogue
 # In Dungeon
