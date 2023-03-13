@@ -11,6 +11,8 @@
 
 5 - Inventory
 
+5.1 - Overlays
+
 6 - Party menu
 
 7 - Journal
@@ -55,6 +57,16 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 ## Concept Art / Wireframe
 ![Github 2 2](https://user-images.githubusercontent.com/99950345/224703689-4aa0cd58-55a8-44e4-9d6d-8dc5c113db80.png)
+
+## Overlays
+On Tap Item
+![Github 2 31](https://user-images.githubusercontent.com/99950345/224704537-f6942153-164c-46e6-a6fc-9efcd82aefa9.png)
+
+Compare Item
+![Github 2 32](https://user-images.githubusercontent.com/99950345/224704703-accf164d-7541-41a4-abde-49c0e4416917.png)
+
+On tap skill
+![Github 2 33](https://user-images.githubusercontent.com/99950345/224704726-35e6ecae-1331-431f-9348-4235766d8c8c.png)
 
 # Inventory
 # Party menu
