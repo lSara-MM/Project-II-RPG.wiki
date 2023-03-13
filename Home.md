@@ -58,7 +58,7 @@
 
 # Social Media
 
-Instagram: @pikumstudios 
+Instagram: [@pikumstudios](@juicycodegames)
 
 Mail: pikumstudios@gmail.com
 
