@@ -47,6 +47,13 @@ This document contains a full description of the user interface designed for our
 Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitled?node-id=60%3A1750&t=0PGT7i2vsjNmCFZR-1)
 
 # Start Screen
+
+## Concept Art
+![Github 2 1](https://user-images.githubusercontent.com/99950345/224702824-9d974b23-415c-4c7a-8103-81a1a46ccb69.png)
+
+## Wireframes
+![Github 2 2](https://user-images.githubusercontent.com/99950345/224702835-afc78a99-28a8-4a0a-bb31-b8a86ef2ca2b.png)
+
 # Main Screen
 # Inventory
 # Party menu
