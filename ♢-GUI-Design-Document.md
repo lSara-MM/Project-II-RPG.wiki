@@ -83,10 +83,18 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ![Github 5](https://user-images.githubusercontent.com/99950345/224710995-27ce3f12-a311-499c-9c3b-5dd0a4ff0023.png)
 
 # Map
+# Settings
 
 ![Github 6](https://user-images.githubusercontent.com/99950345/224712625-d52abe9d-2f9a-4a25-9dae-8afbc9637838.png)
 
-# Settings
+![Github 6 2](https://user-images.githubusercontent.com/99950345/224713009-54adbd3a-06d6-43a2-89dc-ac95a43ce8c6.png)
+
 # Dialogue
+
+![Github 6 3](https://user-images.githubusercontent.com/99950345/224713046-2aa11d88-6c6c-43d3-b60b-4cab7f61eca1.png)
+
 # In Dungeon
+
+
 # Complete/Fail Dungeon
+
