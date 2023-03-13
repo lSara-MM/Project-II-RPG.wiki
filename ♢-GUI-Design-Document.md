@@ -17,6 +17,8 @@
 
 6 - Party menu
 
+6.1 - Overlays
+
 7 - Journal
 
 8 - Map
@@ -77,7 +79,17 @@ On tap skill
 ![Github 3](https://user-images.githubusercontent.com/99950345/224707680-2a5c29d2-0ff8-4d54-9816-f2ca713fc534.png)
 
 # Inventory
+
+
 # Party menu
+
+## Overlays
+
+On Tap Character
+
+Overlay Overview
+
+
 # Journal
 # Map
 # Settings
