@@ -53,3 +53,13 @@
 6. [Audio Bible](♢-Audio-Bible)
 
 7. [Q&A Workflow](♢-Q&A-Workflow)
+
+# Social Media
+
+Instagram: @pikumstudios
+
+Mail: pikumstudios@gmail.com
+
+Phone: +34 620 421 838 
+
+Web: pikumstudios.com
