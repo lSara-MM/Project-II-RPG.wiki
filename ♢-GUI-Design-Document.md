@@ -27,9 +27,7 @@
 
 # Introduction
 
-## Documentacion
-## Tools
-## Fonts
+## Documentacion Tools Fonts
 
 This document contains a full description of the user interface designed for our game
 - The flowchart diagram and wireframes were created with Figma
