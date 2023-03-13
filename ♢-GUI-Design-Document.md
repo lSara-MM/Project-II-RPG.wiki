@@ -52,6 +52,10 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ![Github 2 1](https://user-images.githubusercontent.com/99950345/224703332-0218df07-7b0f-4caa-9290-6ed3bbbbb7ff.png)
 
 # Main Screen
+
+## Concept Art / Wireframe
+![Github 2 2](https://user-images.githubusercontent.com/99950345/224703689-4aa0cd58-55a8-44e4-9d6d-8dc5c113db80.png)
+
 # Inventory
 # Party menu
 # Journal
