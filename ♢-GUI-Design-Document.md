@@ -67,7 +67,7 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 ## Overlays
 
-![Github 4 2](https://user-images.githubusercontent.com/99950345/224711999-d5914c71-1bea-4d39-95a1-e719ab217d31.png)
+![Github 2 21](https://user-images.githubusercontent.com/99950345/224712226-50d77716-92f5-426d-8ce1-0d0fb4676e45.png)
 
 ## Overlays overview
 ![Github 3](https://user-images.githubusercontent.com/99950345/224707680-2a5c29d2-0ff8-4d54-9816-f2ca713fc534.png)
