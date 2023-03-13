@@ -18,3 +18,18 @@
 8 - User Interface
 
 9 -  Technical Guidelines
+
+## Art Style
+
+<br>
+
+Characteristics
+| Guillem Aixut Anderiz | Pau Garriga Brotons | Sonia Cristina Ojeda Lanz | Sonia Cristina Ojeda Lanz |
+|---|---|---|
+| Team Lead | Product Owner | Art Design |  |
+|   Code    |  Game Design  |    Q&A     |  |
+|    Q&A    | Product Owner | |  | 
+|  |  |  |
+| GitHub account: [Guillem Aixut](https://github.com/GuillemAixut) | GitHub account: [DonnoNonno](https://github.com/DonnoNonno) | GitHub account: [SoniaOL](https://github.com/SoniaOL) 
+
+<br>
