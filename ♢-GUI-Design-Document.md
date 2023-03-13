@@ -48,10 +48,8 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 # Start Screen
 
-## Concept Art                    Wireframe
-![Github 2 1](https://user-images.githubusercontent.com/99950345/224702824-9d974b23-415c-4c7a-8103-81a1a46ccb69.png)
-![Github 2 2](https://user-images.githubusercontent.com/99950345/224702835-afc78a99-28a8-4a0a-bb31-b8a86ef2ca2b.png)
-
+## Concept Art / Wireframe
+![Github 2 1](https://user-images.githubusercontent.com/99950345/224703332-0218df07-7b0f-4caa-9290-6ed3bbbbb7ff.png)
 
 # Main Screen
 # Inventory
