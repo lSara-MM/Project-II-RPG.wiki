@@ -59,6 +59,9 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 # Main Screen
 
+
+# Inventory
+
 ## Concept Art / Wireframe
 ![Github 2 2](https://user-images.githubusercontent.com/99950345/224703689-4aa0cd58-55a8-44e4-9d6d-8dc5c113db80.png)
 
@@ -77,9 +80,6 @@ On tap skill
 
 ## Overlays overview
 ![Github 3](https://user-images.githubusercontent.com/99950345/224707680-2a5c29d2-0ff8-4d54-9816-f2ca713fc534.png)
-
-# Inventory
-
 
 # Party menu
 
