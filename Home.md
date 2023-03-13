@@ -13,9 +13,6 @@ Our game in general aspects is a tactical RPG with turn combat based. Set in a d
 
 Based on games like Darkest Dungeon. It will be a fresh experience with memorable characters. 
 
-- The students involved (names and github accounts) and their responsibilities.
-- The index of sections.
-
 <br>
 
 # Team members
