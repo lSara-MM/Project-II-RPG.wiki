@@ -13,6 +13,8 @@
 
 5.1 - Overlays
 
+5.2 Overlays overview
+
 6 - Party menu
 
 7 - Journal
@@ -70,6 +72,9 @@ Compare Item
 On tap skill
 
 ![Github 2 33](https://user-images.githubusercontent.com/99950345/224704726-35e6ecae-1331-431f-9348-4235766d8c8c.png)
+
+## Overlays overview
+![Github 3](https://user-images.githubusercontent.com/99950345/224707112-214a6b67-a138-4949-af70-267acbc2daf2.png)
 
 # Inventory
 # Party menu
