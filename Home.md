@@ -7,6 +7,8 @@ We are a little but efficient studio, that cool bring some cool a fresh experien
 
 # Twisted Tent
 
+<br>
+
 ![Game Logo]()
 
 Our game in general aspects is a tactical RPG with turn combat based. Set in a dark circus pixel art style, and standard player movement.
