@@ -1,35 +1,35 @@
 # GUI Design Document
 ## Index
 
-1 - Introduction
+1. Introduction
 
-2 - User flow design
+2. User flow design
 
-3 - Start Screen
+3. Start Screen
 
-4 - Main Screen
+4. Main Screen
 
-5 - Inventory
+5. Inventory
 
-5.1 - Overlays
+    - Overlays
 
-5.2 Overlays overview
+    - Overlays overview
 
-6 - Party menu
+6. Party menu
 
-6.1 - Overlays
+   - Overlays
 
-7 - Journal
+7. Journal
 
-8 - Map
+8. Map
 
-9 - Settings
+9. Settings
 
-10 - Dialogue
+10. Dialogue
 
-11 - In Dungeon
+11. In Dungeon
 
-12 - Complete/Fail Dungeon
+12. Complete/Fail Dungeon
 
 # Introduction
 
@@ -46,6 +46,9 @@ This document contains a full description of the user interface designed for our
 - Fondamento
  
 - Finger Paint
+
+## Palette
+- TODOOOOO
 
 # User flow design
 
