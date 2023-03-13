@@ -58,7 +58,7 @@
 
 # Social Media
 
-Instagram: @pikumstudios
+Instagram: @pikumstudios 
 
 Mail: pikumstudios@gmail.com
 
