@@ -66,17 +66,8 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ![Github 2 2](https://user-images.githubusercontent.com/99950345/224703689-4aa0cd58-55a8-44e4-9d6d-8dc5c113db80.png)
 
 ## Overlays
-On Tap Item
 
-![Github 2 31](https://user-images.githubusercontent.com/99950345/224704537-f6942153-164c-46e6-a6fc-9efcd82aefa9.png)
-
-Compare Item
-
-![Github 2 32](https://user-images.githubusercontent.com/99950345/224704703-accf164d-7541-41a4-abde-49c0e4416917.png)
-
-On tap skill
-
-![Github 2 33](https://user-images.githubusercontent.com/99950345/224704726-35e6ecae-1331-431f-9348-4235766d8c8c.png)
+![Github 4 2](https://user-images.githubusercontent.com/99950345/224711999-d5914c71-1bea-4d39-95a1-e719ab217d31.png)
 
 ## Overlays overview
 ![Github 3](https://user-images.githubusercontent.com/99950345/224707680-2a5c29d2-0ff8-4d54-9816-f2ca713fc534.png)
