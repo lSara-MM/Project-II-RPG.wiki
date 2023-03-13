@@ -27,14 +27,18 @@
 
 # Introduction
 
-## Documentacion Tools Fonts
+## Documentacion
 
 This document contains a full description of the user interface designed for our game
+
+## Tools 
 - The flowchart diagram and wireframes were created with Figma
 
 - The assets used were edited in Photoshop
-- Fondamento
 
+## Fonts
+- Fondamento
+ 
 - Finger Paint
 
 # User flow design
