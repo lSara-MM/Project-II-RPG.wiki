@@ -2,7 +2,10 @@
 
 ![Team / Game Logo]()
 
-- Game title and a short description with a screenshot.
+Our game in general aspects is a tactical RPG with turn combat based. Set in a dark circus pixel art style, and standard player movement.
+
+Based on games like Darkest Dungeon. It will be a fresh experience with memorable characters. 
+
 - The students involved (names and github accounts) and their responsibilities.
 - The index of sections.
 
