@@ -42,6 +42,10 @@ This document contains a full description of the user interface designed for our
 - Finger Paint
 
 # User flow design
+
+![Github 1](https://user-images.githubusercontent.com/99950345/224702379-2cd3d70f-6d9d-4a0e-be9f-cc1eb68b164f.png)
+Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitled?node-id=60%3A1750&t=0PGT7i2vsjNmCFZR-1)
+
 # Start Screen
 # Main Screen
 # Inventory
