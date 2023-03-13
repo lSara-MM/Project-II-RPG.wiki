@@ -58,10 +58,10 @@
 
 # Social Media
 
-Instagram: [@pikumstudios](@juicycodegames)
+Instagram: [@pikumstudios](https://github.com/lSara-MM/Project-II-RPG/wiki)
 
-Mail: pikumstudios@gmail.com
+Mail: [pikumstudios@gmail.com](https://github.com/lSara-MM/Project-II-RPG/wiki)
 
-Phone: +34 620 421 838 
+Phone: [+34 620 421 838](https://github.com/lSara-MM/Project-II-RPG/wiki)
 
-Web: pikumstudios.com
+Web: [pikumstudios.com](https://github.com/lSara-MM/Project-II-RPG/wiki)
