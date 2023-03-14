@@ -28,13 +28,13 @@
 
 <br>
 
-Drawing: With some stylized part on dialog scenes
+    - Drawing: With some stylized part on dialog scenes
 
-Camera: It will be top down on exploration part, and front line in combat
+    - Camera: It will be top down on exploration part, and front line in combat
 
-Time Period: The game will set in a autumn
+    - Time Period: The game will set in a autumn
 
-Atmosphere: It will set in a afternoon/night style with a grey cloudy day. No atmosphere cycle
+    - Atmosphere: It will set in a afternoon/night style with a grey cloudy day. No atmosphere cycle
 
-Shape: Rounded pixel art
+    - Shape: Rounded pixel art
 
