@@ -1,5 +1,13 @@
 # Audio Bible
 
+## Index
+1. Introduction
+2. In detail
+   - Music
+   - Dialogue
+   - FX
+3. Samples
+4. Technical Guidelines
 ## Introduction
 In the game you will be located in a fair, so the music will be principally inspired by the music that we listen to when we go to the fair in our town, but it will have a darker tone, to emphasize the fact that something is bad, and because the most important space of the game is a circus, the typical music of it. Also will appear music from the 50's, because the game is located in that time.
 The principal objective of the music in these games is to make the experience more immersive and enjoyable. The FX will be used to make the game more active.
