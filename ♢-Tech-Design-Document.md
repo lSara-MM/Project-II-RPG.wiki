@@ -12,21 +12,21 @@
 
 5. Technical Risks
 
-5.1. Performance budgets
+Performance budgets
 
 6. Structure 
 
-6.1. Carpets organization
+Carpets organization
 
-6.2. Naming rules
+Naming rules
 
 7. Levels 
 
-7.1. Tutorial 
+Tutorial 
 
-7.2. Town 
+Town 
 
-7.3. Dungeon 1
+Dungeon 1
 
 8. Coding rules
 
