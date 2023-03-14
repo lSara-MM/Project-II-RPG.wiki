@@ -1,4 +1,4 @@
-# Production Plan  (porfa utilizad el mismo formato todos :D)
+# Production Plan
 
 # Contents
 
