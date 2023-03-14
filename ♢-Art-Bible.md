@@ -105,3 +105,5 @@ Transitions will be a simple fade-to-black with a zoom in/out
 ![Art B 10](https://user-images.githubusercontent.com/99950345/225084607-f8982e84-4087-4051-a611-2b4a326236ee.png)
 
 # Technical Guidelines
+
+![Art B 11](https://user-images.githubusercontent.com/99950345/225084828-bc5cf7c0-1b08-45f1-8b7e-b92c0a3d9f5c.png)
