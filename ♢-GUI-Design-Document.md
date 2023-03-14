@@ -51,11 +51,10 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ![Github 2 1](https://user-images.githubusercontent.com/99950345/224703332-0218df07-7b0f-4caa-9290-6ed3bbbbb7ff.png)
 
 # Inventory
-
-![Uploading inv 1.png…]()
+![inventory](https://user-images.githubusercontent.com/93879867/225135097-a6c1a00a-c25a-43fc-9db9-e3f9b8cc6aa5.jpg)
 
 ## Concept Art / Wireframe
-![Github 2 2](https://user-images.githubusercontent.com/99950345/224703689-4aa0cd58-55a8-44e4-9d6d-8dc5c113db80.png)
+
 
 ## Overlays
 
@@ -104,4 +103,4 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 ![References 3](https://user-images.githubusercontent.com/99950345/225112698-0e28fa13-616b-43b2-8870-ecff98faddc4.png)
 
-Click [here](https://github.com/lSara-MM/Project-II-RPG/tree/main/Output/Assets/GUI) to view the UI Assets.
+> Click [here](https://github.com/lSara-MM/Project-II-RPG/tree/main/Output/Assets/GUI) to view the UI Assets.
