@@ -129,7 +129,7 @@ Some debuffs: reduce stats, poison (damage over each round that is reduced at ea
 ## After Combat:
 Allies will gain experience points, leveling up and increasing the base stats. Materials can also be obtained from foes when defeating them.
 
-## Missions & Achievements
+# Missions & Achievements
 
 This first release of the game will only have 3 missions, two main ones and one side quest.
 The first mission will be the tutorial, the second one will be the first dungeon, and the side quest will consist of gathering resources from a dungeon (the only one open).
@@ -166,7 +166,7 @@ Gui controls:
 Exit control:
 * In options → Click Exit
 
-# Save & Load
+## Save & Load
 
 Outside of dungeons the player can save at any moment the game. On the other hand, when the player enters a dungeon the game is saved automatically upon entering and cannot be saved unless they interact with a checkpoint that can be found in one room of the dungeon or they exit the dungeon. This is done to prevent players from exiting the game if they see a combat is lost to restart the combat.
 
