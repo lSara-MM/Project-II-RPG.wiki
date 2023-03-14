@@ -20,7 +20,7 @@ Recruit doomed souls like yourself and defeat The Showman to escape from this ni
 USP:
 * Combat based on stances, adding an additional layer of strategy that most RPGs don’t have.
 * Positioning of your party's members is key to using certain skills of each character.
-* Dark, mysterious and intriguing narrative (estaba en slides).
+* Dark, mysterious and intriguing narrative.
 * Unique way of upgrading your character, unlike most RPGs, there are no equipment drops in this game, you will gather materials and create your own equipment!
 * Save the doomed workers that can be found in the dungeons so that they may help you beat The Showman, selling you new items, creating new equipment and giving you quests to gather new and better materials joining to your party.
 
