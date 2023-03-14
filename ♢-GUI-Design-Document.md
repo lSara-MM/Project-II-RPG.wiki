@@ -7,31 +7,29 @@
 
 3. Start Screen
 
-4. Main Screen
-
-5. Inventory
+4. Inventory
 
     - Overlays
 
     - Overlays overview
 
-6. Party menu
+5. Party menu
 
    - Overlays
 
-7. Journal
+6. Journal
 
-8. Map
+7. Map
 
-9. Settings
+8. Settings
 
-10. Dialogue
+9. Dialogue
 
-11. In Dungeon
+10. In Dungeon
 
-12. Complete/Fail Dungeon
+11. Complete/Fail Dungeon
 
-13. References
+12. References
 
 # Introduction
 
@@ -52,10 +50,9 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ## Concept Art / Wireframe
 ![Github 2 1](https://user-images.githubusercontent.com/99950345/224703332-0218df07-7b0f-4caa-9290-6ed3bbbbb7ff.png)
 
-# Main Screen
-
-
 # Inventory
+
+![Uploading inv 1.png…]()
 
 ## Concept Art / Wireframe
 ![Github 2 2](https://user-images.githubusercontent.com/99950345/224703689-4aa0cd58-55a8-44e4-9d6d-8dc5c113db80.png)
@@ -78,6 +75,9 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 ![Github 5](https://user-images.githubusercontent.com/99950345/224710995-27ce3f12-a311-499c-9c3b-5dd0a4ff0023.png)
 
 # Map
+
+![mapa 1 UI](https://user-images.githubusercontent.com/99950345/225127343-1ce832b2-e5b2-4c57-aad3-360e3f9943e6.png)
+
 # Settings
 
 ![Github 6](https://user-images.githubusercontent.com/99950345/224712625-d52abe9d-2f9a-4a25-9dae-8afbc9637838.png)
