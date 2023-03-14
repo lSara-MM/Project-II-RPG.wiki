@@ -185,7 +185,17 @@ The saved attributes of the game would be:
 
 # Levels
 ## House of Terrors
-# Game progress (Game flow)
+
+* Name: House of Terrors
+* Encounter: The first thing that the player encounters is and small garden and the door to enter the dungeon, once it enters the music starts playing and sees three possible paths,  there is one path with fluorescent arrows lights. On the combats of the dungeon there is a passive effect where the characters in the last position have less defense but more damage. 
+* Objectives: The player needs to explore the dungeon to find the specter boss that is inside, when the boss is defeated,it drops an item necessary to continue with the main story of the game.
+* Puzzles:None
+* Characters: Inside this dungeon can be found the fifth party member who is the shopkeeper that allows you to create equipment (the Fire Eater).
+* Enemies: Bewitched Wardrobe (a frontline [1,2] tank monster that can protect other enemies and blind the parties backline), Cursed Puppet (a midlines [2,3] damage dealer that have an AoE attack that damages almost all party members), Possessed Painting (a backline [3,4] debuffer that damage backlines and lowers their precision or damages the frontline lowering their defense) , The Poltergeist (The Boss of the dungeon that has given live to all enemies of the House of Terrors, in combat scares frontline making them move back to the backline , becomes almost immune for two turns as it becomes intangible where the party should buff themselves, debuffs heavily one party member reducing its defenses and deals AoE damage to the frontline reducing resistance for all the combat)
+* Items:In this dungeon can be found 3 types of materials, “enchanted cloth”, “scrap” and the more rare “ectoplasm”.
+* Music and sound FX: The Dungeon would have a tetric music.
+
+![dunge](https://user-images.githubusercontent.com/99950345/225134367-11c2c5b0-6663-48b7-96c5-1a2145cc55d2.png)
 
 # Characters
 ## Protagonist:
@@ -238,4 +248,4 @@ They are childish and innocent, one could say that they are trapped in time, giv
 ### **What is their goal?** 
 Since working with The Showman they have none, but they like you so they are going to help, “Anything for a real wizard! Maybe you could even split me from this dummy!”
 	
-# Levels
+# Items
