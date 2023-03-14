@@ -214,6 +214,10 @@ The saved attributes of the game would be:
 
 ![dunge](https://user-images.githubusercontent.com/99950345/225134367-11c2c5b0-6663-48b7-96c5-1a2145cc55d2.png)
 
+# Game Flow
+
+![Game Flow](https://raw.githubusercontent.com/lSara-MM/Project-II-RPG/main/docs/FlowGame.jpg)
+
 # Characters
 ## Protagonist:
 ### **Who is he?** 
