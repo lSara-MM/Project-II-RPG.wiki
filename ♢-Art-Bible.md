@@ -62,6 +62,10 @@
 
 ![Art B 3](https://user-images.githubusercontent.com/99950345/225081496-03a991fb-98d5-44b9-81bf-344b4fe3d16b.png)
 
+##Animation
+
+![prota_walking](https://user-images.githubusercontent.com/99950345/225082663-5f4221ef-031b-485d-bfad-8ae737ead34d.gif)
+
 # Level of Detail
 
 # Camera
