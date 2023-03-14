@@ -57,10 +57,9 @@ This document contains a full description of the user interface designed for our
 **Currently** our main screen will have no HUD like Undertale.
 
 # Inventory
-![inventory](https://user-images.githubusercontent.com/93879867/225135097-a6c1a00a-c25a-43fc-9db9-e3f9b8cc6aa5.jpg)
 
 ## Concept Art / Wireframe
-
+![inventory](https://user-images.githubusercontent.com/93879867/225135097-a6c1a00a-c25a-43fc-9db9-e3f9b8cc6aa5.jpg)
 
 ## Overlays
 
@@ -70,6 +69,9 @@ This document contains a full description of the user interface designed for our
 ![Github 3](https://user-images.githubusercontent.com/99950345/224707680-2a5c29d2-0ff8-4d54-9816-f2ca713fc534.png)
 
 # Party menu
+
+## Concept Art / Wireframe
+![Concept_Social](https://user-images.githubusercontent.com/93879867/225153736-faf6834d-fb05-44f6-ba12-15a257986a70.jpg)
 
 ## Overlays
 
