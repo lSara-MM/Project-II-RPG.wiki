@@ -7,7 +7,9 @@
 
 3. Start Screen
 
-4. Inventory
+4. Main Screen
+
+5. Inventory
 
     - Overlays
 
