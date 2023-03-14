@@ -1,6 +1,6 @@
 # Pikum Studios
 
-![Team Logo]()
+![Team Logo]()![Logo_Pikum](https://user-images.githubusercontent.com/99950345/225044319-a3c15307-af84-4e0a-a36f-39f7c844b6f4.png)
 
 Pikum Studios
 We are a little but efficient studio, that cool bring some cool a fresh experiences to the players
@@ -8,8 +8,6 @@ We are a little but efficient studio, that cool bring some cool a fresh experien
 # Twisted Tent
 
 <br>
-
-![Game Logo]()
 
 Our game in general aspects is a tactical RPG with turn combat based. Set in a dark circus pixel art style, and standard player movement.
 
