@@ -11,7 +11,7 @@
 
 ## Summary
 
-Tent of Terrors is a dungeon crawling  RPG set in a Freak Show in the Soviet Union just at the beginning of the Cold War I, where you (the protagonist) are trying to find an escape from the crude reality that surrounds you, until one day, a mysterious circus comes to your city. Without thinking twice, you enter there to try luck. 
+Tent of Terrors is a dungeon crawling  RPG set in a Freak Show in the Soviet Union just at the beginning of the Cold War, where you (the protagonist) are trying to find an escape from the crude reality that surrounds you, until one day, a mysterious circus comes to your city. Without thinking twice, you enter there to try luck. 
 
 Once inside, The Showman offers you a place as a magician in the circus, and you gladly accept. However, nothing is as pretty as it seems, and quickly you start to realize that madness is consuming everyone within, and soon it will be your turn, unless you manage to escape.
 
