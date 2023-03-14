@@ -54,7 +54,13 @@
 
     - Shape: Rounded pixel art
 
+![Art B 1](https://user-images.githubusercontent.com/99950345/225081091-cfdc42c9-719f-41b6-aaad-da0de6864d72.png)
+
 # Character Art
+
+![Art B 2](https://user-images.githubusercontent.com/99950345/225081486-323ab783-3e7b-4e90-954f-47433c284112.png)
+
+![Art B 3](https://user-images.githubusercontent.com/99950345/225081496-03a991fb-98d5-44b9-81bf-344b4fe3d16b.png)
 
 # Level of Detail
 
