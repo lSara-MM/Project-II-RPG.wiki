@@ -1,5 +1,8 @@
-# TDD (Tech Design Document) (porfa utilizad el mismo formato todos :D)
+# TDD (Tech Design Document)
 
-Technical profile: hardware baseline (cpu, gpu, memory),
-resolution, fps, assets, etc. code style, target hardware, performance budgets, branching policy,
-version list, external libraries, build delivery method…
+# Table of contents
+
+1. Game concept
+Development Requirements
+Schedule
+Technical Goals
