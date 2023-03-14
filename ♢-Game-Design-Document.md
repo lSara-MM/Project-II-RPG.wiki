@@ -72,7 +72,7 @@ When you defeat enemies as a reward you acquire materials. These materials are u
 The party characters can increase their stats by being equipped with objects that can be crafted using drops and money, and by leveling after gaining XP from defeating enemies. You can choose which object you equip your party members to increase certain stats, meanwhile leveling is automatic and doesn’t allow you to choose which stats are upgraded.
 
 Outside of combat mechanics players can only walk around and interact with other NPCs talking or selling or buying items if they are shopkeepers. 
-During combat , you take turns between your party and the enemies. On your turn you can move to change position, pass your turn or use one of your abilities if they are enabled. During the turns of your party you can use consumable items. (STATS Y EFECTOS DE ESTADO)
+During combat , you take turns between your party and the enemies. On your turn you can move to change position, pass your turn or use one of your abilities if they are enabled. During the turns of your party you can use consumable items. 
 
 ## Objectives
 
@@ -103,6 +103,7 @@ Characters can be equipped with items to increase their stats. There are 8 slots
 ## Start of Combat:
 At the beginning of combat, you can choose the stance of each of the characters of your party, giving certain benefits depending on your playstyle.
 During combat, characters and enemies get to play depending on speed stat, and the order is kept during combat. If there is a draw, friendly characters will be able to act before the enemies.
+
 Example:
 P stands for a character that controls the player and E for enemy, the latter differentiates them.
 With the following stats:
