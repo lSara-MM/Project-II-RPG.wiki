@@ -19,3 +19,21 @@
 9. Mechanics 
 10. AI 
 11. Test Plan
+
+# Game concept
+# Development Requirements
+# Schedule
+# Technical Goals
+# Technical Risks
+## Performance budgets
+# Structure 
+## Carpets organization
+## Naming rules
+# Levels 
+## Tutorial 
+## Town 
+## Dungeon 1
+# Coding rules
+# Mechanics 
+# AI 
+# Test Plan
