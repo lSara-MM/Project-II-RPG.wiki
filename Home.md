@@ -1,6 +1,6 @@
 # Pikum Studios
 
-![Team Logo]()![Logo_Pikum](https://user-images.githubusercontent.com/99950345/225044319-a3c15307-af84-4e0a-a36f-39f7c844b6f4.png)
+![Logo_Pikum](https://user-images.githubusercontent.com/99950345/225044438-79fcc3e7-3851-43fd-8254-f8fac09dd45c.png)
 
 Pikum Studios
 We are a little but efficient studio, that cool bring some cool a fresh experiences to the players
