@@ -21,10 +21,38 @@
 * Revisiones semanales.
 * Releases y Quality testing cada 2 semanas como mucho
 * Test Releases:
-      * Bug Reports
-      * Performance Report
+    - Bug Reports
+    - Performance Report
 
 # Software to be used
+
+* Visual Studio 
+* Photoshop 
+* Figma 
+* Trello 
+* Toon Boom Harmony
+
 # Delivery protocol
+
+Entregar la Release del juego con todo el contenido del proyecto hasta la fecha
+
+## Vertical Slice
+
+* Due date: April 20th
+* Have all necessary systems running
+* Have enough content to give the player a solid idea of the game
+* Players can win/lose and Pause the Game
+* All necessary Soundtracks and effects
+
+## Alfa
+
+* Due date: May 16th
+* All remaining content
+
+## Gold
+
+* Due date: June 13st
+* Any last touches
+
 # Bug properties
 # Quality Testing
