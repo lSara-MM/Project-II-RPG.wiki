@@ -53,3 +53,4 @@
 # Mechanics 
 # AI 
 # Test Plan
+To test all the features that we will produce for the project, the team is going to do weekly revisions to test all the features added during that sprint. Also the QA will revise and polish the code, removing bugs, memory leaks and make the code more understandable for all.
