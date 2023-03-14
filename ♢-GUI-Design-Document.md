@@ -31,6 +31,8 @@
 
 12. Complete/Fail Dungeon
 
+13. References
+
 # Introduction
 
 ## Documentacion
@@ -93,3 +95,12 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 # Complete/Fail Dungeon
 
 ![Github 8](https://user-images.githubusercontent.com/99950345/224713294-403c5418-6f94-48c3-9944-51045ac18117.png)
+
+# References
+
+![References 1](https://user-images.githubusercontent.com/99950345/225112672-7c647177-dee5-4a9b-a477-937ed36547dd.png)
+
+![References 2](https://user-images.githubusercontent.com/99950345/225112687-68114be6-90d0-4053-92b6-21c0e881681e.png)
+
+![References 3](https://user-images.githubusercontent.com/99950345/225112698-0e28fa13-616b-43b2-8870-ecff98faddc4.png)
+
