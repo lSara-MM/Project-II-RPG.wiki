@@ -121,19 +121,32 @@ Some debuffs: reduce stats, poison (damage over each round that is reduced at ea
 ## After Combat:
 Allies will gain experience points, leveling up and increasing the base stats. Materials can also be obtained from foes when defeating them.
 
-4 vs 4 Combat style
-Por turnos, el orden se decide por la velocidad de cada personaje / enemigo
-Hay ataques a distancia y ataques a melee
-Algunos ataques pueden (a rellenar)
-El usuario puede usar objetos en medio de una batalla: pociones y otras bebidas
-Cada personaje tiene 4 habilidades que puede usar en su turno
-Cada habilidad solo se puede lanzar desde sus posiciones(ej: una habilidad solo se puede usar si el personaje se encuentra en la 4ta posición)
-Cuando pasas el ratón por encima de una habilidad, se muestra a quien hara efecto y sus especificaciones
-Cuando es el turno de un personaje sus stats se muestran abajo a la derecha
-Los turnos se pueden usar para usar una habilidad o para cambiar de posición
-Los efectos de estado desaparecen al cabo de unos turnos.
+* 4 vs 4 Combat style
+* Por turnos, el orden se decide por la velocidad de cada personaje / enemigo
+* Hay ataques a distancia y ataques a melee
+* Algunos ataques pueden (a rellenar)
+* El usuario puede usar objetos en medio de una batalla: pociones y otras bebidas
+* Cada personaje tiene 4 habilidades que puede usar en su turno
+* Cada habilidad solo se puede lanzar desde sus posiciones(ej: una habilidad solo se puede usar si el personaje se encuentra en la 4ta posición)
+* Cuando pasas el ratón por encima de una habilidad, se muestra a quien hara efecto y sus especificaciones
+* Cuando es el turno de un personaje sus stats se muestran abajo a la derecha
+* Los turnos se pueden usar para usar una habilidad o para cambiar de posición
+* Los efectos de estado desaparecen al cabo de unos turnos.
 
 ## Missions & Achievements
+
+This first release of the game will only have 3 missions, two main ones and one side quest.
+The first mission will be the tutorial, the second one will be the first dungeon, and the side quest will consist of gathering resources from a dungeon (the only one open).
+1rst mission: Tutorial → To Introduce the player into the mechanics of the game
+* Guide helps you explaining what to do when you encounter the first enemy
+* After the battle, she explains you some of the story and everything about the safe zone and the dungeons
+* Rewards: 50 gold pieces and access to the safe zone
+1rst dungeon → House of Terrors → made to show the player the peace of the dungeons.
+* Has boss battle
+* introduced by a person in the safe zone.
+* Rewards: Trade Market Owner / Paladin(o similar)
+Extra 1 → Side Quest → Collect 10 Leather parts (only found in the first dungeon) to make a Leather suit (Item that raises 20 the defense and 5 vel)
+
 ## Controls
 ## Save & Load
 # Levels
