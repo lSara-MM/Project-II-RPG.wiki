@@ -1,13 +1,13 @@
 # Art Bible
 ## Index
 
-1 - Art Style
+1. Art Style
 
     - General Color Palettes
 
     - References
 
-2 - Character Art
+2. Character Art
 
     - Sketches & Colour Palette
 
@@ -17,23 +17,23 @@
 
     - Animations
 
-3 - Level of Detail
+3. Level of Detail
 
-4 - Camera
+4. Camera
 
-5 - Colour Palette
+5. Colour Palette
 
-6 - Environment/Atmosphere
+6. Environment/Atmosphere
 
     - Backgrounds
 
     - Ambient Items
 
-7 - Texture Surface
+7. Texture Surface
 
-8 - User Interface
+8. User Interface
 
-9 -  Technical Guidelines
+9. Technical Guidelines
 
 ## Art Style
 
