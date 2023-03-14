@@ -23,7 +23,5 @@
 
 <br>
 
-| Type: 2D | Art: Pixel art |
-
 
 <br>
