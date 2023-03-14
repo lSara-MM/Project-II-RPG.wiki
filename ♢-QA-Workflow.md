@@ -12,14 +12,14 @@
 
 ## Pre-production: Defining Concept and Documentation
 
-* Revisiones semanales.
-* El Team Leader revisará las tareas.
-* Dividir y reforzar las partes de los documentos que vayan con retraso
+* Weekly reviews.
+* The Team Leader will review the tasks.
+* Divide and reinforce the parts of the documents that are late
 
 ## Production: Vertical Slice and Alpha
 
-* Revisiones semanales.
-* Releases y Quality testing cada 2 semanas como mucho
+* Weekly reviews.
+* Releases and Quality testing every 2 weeks at most
 * Test Releases:
     - Bug Reports
     - Performance Report
@@ -34,7 +34,7 @@
 
 # Delivery protocol
 
-Entregar la Release del juego con todo el contenido del proyecto hasta la fecha
+Deliver the Release of the game with all the content of the project to date
 
 ## Vertical Slice
 
