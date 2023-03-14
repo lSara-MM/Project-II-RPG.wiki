@@ -25,10 +25,5 @@
 
 | Type: 2D | Art: Pixel art |
 
-| Category: Dark fantasy | Drawing: With some stylized part on dialog scenes |
-
-| Game design | Code |
-
-
 
 <br>
