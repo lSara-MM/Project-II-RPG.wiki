@@ -55,4 +55,15 @@ Entregar la Release del juego con todo el contenido del proyecto hasta la fecha
 * Any last touches
 
 # Bug properties
+
+Bug review once a week and important before finishing the task look for bugs and check that there are no memory leaks
+
+* Github Issue: For bug reporting
+
+![DIAGRAMA QA](https://user-images.githubusercontent.com/99950345/225090902-5a24bfd0-c6f9-468a-97dd-20d6ef6c6279.png)
+
 # Quality Testing
+
+Once a game component is finished/finalized, the game must be tested in Debug form and a Release must be done to test it as if it were the final game and thus avoid errors, memory leaks and that everything is working correctly.
+
+Also to decide if the game works, it looks as we had thought and if it does not exceed 20-30 minutes of gameplay..
