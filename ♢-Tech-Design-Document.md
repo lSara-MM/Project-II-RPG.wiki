@@ -50,6 +50,33 @@
 ## Town 
 ## Dungeon 1
 # Coding rules
+- All the names must be in English.
+- All the functions must start with Capital letters. If the name of the function has two or more words, the first letter of every word needs to be in capital letters.
+- Variables must be without capital letters.
+- Globals and constants must be in capital letters.
+- Comment what is doing every function. This will be useful if we forget what is doing some function and if it is not necessary.
+All the variables must have a suffix to know what type it is:
+
+	Variables int - `variable_I`
+
+	Variables bool - `variable_B`
+
+- Enums must be in capital letters.
+- If the code of a function is very extensive and we are going to use a part of that function several times, make that part an extra function. Example:
+`void OpenSettings() // We will use it several times so to make the codification faster we make it a function.`
+- Style of the code:
+   - Pointers: `something* variable` 
+   - Loops: 
+                    `if(something)`
+
+                    `{`
+
+				`Very long function`
+
+                     `}`
+
+`if(something)  { Very short function }`
+
 # Mechanics 
 **Out of combat**
 
