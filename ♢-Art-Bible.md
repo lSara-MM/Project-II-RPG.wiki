@@ -58,7 +58,7 @@
 
 # Character Art
 
-![Art B 2](https://user-images.githubusercontent.com/99950345/225081486-323ab783-3e7b-4e90-954f-47433c284112.png)
+![Art B 2](https://user-images.githubusercontent.com/99950345/225082116-5751df76-4d01-42c2-a823-f2c1a5ca6af8.png)
 
 ![Art B 3](https://user-images.githubusercontent.com/99950345/225081496-03a991fb-98d5-44b9-81bf-344b4fe3d16b.png)
 
