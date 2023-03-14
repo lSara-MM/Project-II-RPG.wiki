@@ -118,6 +118,7 @@ Example:
 110% precision on attack vs 20% dodge -> 110-90=10; 100-90=10% to dodge.
 
 If a character receives damage, damage will be reduced depending on their armor. Attacks also have a chance to be critical, determined by a stat, and the damage done in a critical hit is also determined by another stat.
+
 There are also status effects, some beneficial(buffs) and others not (debuffs). If a character tries to apply a debuff to another, the latter has a chance to ignore it:
 skill’s precision+attacker’s precision-defender’s resistance
 If this difference is greater than 100, the attack always will apply the status effect. If the difference is not greater than a hundred, the difference between 1’’ and the value obtained will be the chance to apply the status effect.
