@@ -28,5 +28,6 @@
 | Team Lead | Product Owner | Art Design |
 |   Code    |  Game Design  |    Q&A     |
 |    Q&A    | Product Owner | | |  |  |
+|    Q&A    | Product Owner | | |  |  |
 
 <br>
