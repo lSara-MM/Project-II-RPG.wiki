@@ -37,22 +37,12 @@
 
 This document contains a full description of the user interface designed for our game
 
-## Tools 
-- The flowchart diagram and wireframes were created with Figma
-
-- The assets used were edited in Photoshop
-
-## Fonts
-- Fondamento
- 
-- Finger Paint
-
-## Palette
-- TODOOOOO
+![GUI Design Document (Introduction)](https://user-images.githubusercontent.com/93879867/225063067-42d69628-58d4-4221-8d39-e484173cb271.jpg)
 
 # User flow design
 
 ![Github 1](https://user-images.githubusercontent.com/99950345/224702379-2cd3d70f-6d9d-4a0e-be9f-cc1eb68b164f.png)
+
 Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitled?node-id=60%3A1750&t=0PGT7i2vsjNmCFZR-1)
 
 # Start Screen
@@ -94,10 +84,11 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 # Dialogue
 
-![Github 6 3](https://user-images.githubusercontent.com/99950345/224713046-2aa11d88-6c6c-43d3-b60b-4cab7f61eca1.png)
+![GUI Design Document (Dialogue)](https://user-images.githubusercontent.com/93879867/225063818-1428aeef-7981-4814-9c81-91d6612a6d3b.jpg)
 
 # In Dungeon
 
+![GUI Design Document (In Dungeon)](https://user-images.githubusercontent.com/93879867/225065255-b35fe052-7352-44c0-963c-b33f3802abb6.jpg)
 
 # Complete/Fail Dungeon
 
