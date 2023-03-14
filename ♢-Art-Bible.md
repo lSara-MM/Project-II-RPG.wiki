@@ -3,7 +3,19 @@
 
 1 - Art Style
 
+    - General Color Palettes
+
+    - References
+
 2 - Character Art
+
+    - Sketches & Colour Palette
+
+    - Character Poses
+
+    - Expression of the Character
+
+    - Animations
 
 3 - Level of Detail
 
@@ -12,6 +24,10 @@
 5 - Colour Palette
 
 6 - Environment/Atmosphere
+
+    - Backgrounds
+
+    - Ambient Items
 
 7 - Texture Surface
 
