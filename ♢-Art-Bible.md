@@ -35,7 +35,7 @@
 
 9. Technical Guidelines
 
-## Art Style
+# Art Style
 
 <br>
 
@@ -54,3 +54,18 @@
 
     - Shape: Rounded pixel art
 
+# Character Art
+
+# Level of Detail
+
+# Camera
+
+# Colour Palette
+
+# Environment/Atmosphere
+
+# Texture Surface
+
+# User Interface
+
+# Technical Guidelines
