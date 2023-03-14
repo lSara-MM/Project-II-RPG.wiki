@@ -9,7 +9,7 @@
 * Platform: PC
 * Similar Games or Sagas: Darkest Dungeon.
 
-# Summary
+## Summary
 
 Tent of Terrors is a dungeon crawling  RPG set in a Freak Show in the Soviet Union just at the beginning of the Cold War I, where you (the protagonist) are trying to find an escape from the crude reality that surrounds you, until one day, a mysterious circus comes to your city. Without thinking twice, you enter there to try luck. 
 
