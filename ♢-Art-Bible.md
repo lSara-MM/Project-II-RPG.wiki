@@ -23,10 +23,10 @@
 
 <br>
 
-| Eric Segovia Baena | Andreu Nosàs Soler |
-|---|---|
+| Type: 2D | Art: Pixel art |
+| Category: Dark fantasy | Drawing: With some stylized part on dialog scenes |
 | Game design | Code | 
-|     Q&A     | Q&A  |
-| GitHub account: [Icefenix7198](https://github.com/Icefenix7198) | GitHub account: [AndyCubico](https://github.com/AndyCubico) |
+| Camera: It will be top down on exploration part, and front line in combat | Time Period: The game will set in a autumn |
+| Atmosphere: It will set in a afternoon/night style with a grey cloudy day. No atmosphere cycle | Shape: Rounded pixel art |
 
 <br>
