@@ -89,7 +89,10 @@ This document contains a full description of the user interface designed for our
 
 # In Dungeon
 
-![GUI Design Document (In Dungeon)](https://user-images.githubusercontent.com/93879867/225065255-b35fe052-7352-44c0-963c-b33f3802abb6.jpg)
+![combat](https://user-images.githubusercontent.com/93879867/225141121-61e5e9cb-a3ba-4129-808d-04cdc7c9d460.jpg)
+
+![combat2](https://user-images.githubusercontent.com/93879867/225141170-6bd73287-4fed-4a03-a2e4-ccd4eea0d8fb.jpg)
+
 
 # Complete/Fail Dungeon
 
@@ -102,5 +105,8 @@ This document contains a full description of the user interface designed for our
 ![References 2](https://user-images.githubusercontent.com/99950345/225112687-68114be6-90d0-4053-92b6-21c0e881681e.png)
 
 ![References 3](https://user-images.githubusercontent.com/99950345/225112698-0e28fa13-616b-43b2-8870-ecff98faddc4.png)
+
+![References 4](https://user-images.githubusercontent.com/93879867/225141252-33b73bd4-6aa8-4b0e-b3e0-6d72a8363fef.jpg)
+
 
 > Click [here](https://github.com/lSara-MM/Project-II-RPG/tree/main/Output/Assets/GUI) to view the UI Assets.
