@@ -23,11 +23,8 @@
 
 <br>
 
-| Guillem Aixut Anderiz | Pau Garriga Brotons | Sonia Cristina Ojeda Lanz |
-|---|---|---|
-| Team Lead | Product Owner | Art Design |
-|   Code    |  Game Design  |    Q&A     |
-|    Q&A    | Product Owner | | |  |  |
-|    Q&A    | Product Owner | | |  |  |
+| Type: 2D | Art: Pixel art | Category: Dark fantasy | Drawing: With some stylized part on dialog scenes |
+|---|---|---|---|
+| Camera: It will be top down on exploration part, and front line in combat | Time Period: The game will set in a autumn | tmosphere: It will set in a afternoon/night style with a grey cloudy day. No atmosphere cycle | Shape: Rounded pixel art |
 
 <br>
