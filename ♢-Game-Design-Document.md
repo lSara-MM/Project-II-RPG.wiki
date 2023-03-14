@@ -184,6 +184,19 @@ The saved attributes of the game would be:
 * What dungeon bosses have been defeated
 
 # Levels
+
+## Circus Terrains
+
+* Name: Circus Terrains
+* Encounter: The player enters the level. Describe in detail what will happen.
+* Objectives: What needs to be done to finish the level. Describes what happens when the character achieves his goal.
+* Puzzles:
+* Characters: The Oracle 
+* Enemies: None, this is the hub, not a dungeon
+* Items: None, but here can be used to craft equipment
+* Music and sound FX: Here circus music sounds 
+
+
 ## House of Terrors
 
 * Name: House of Terrors
@@ -249,3 +262,29 @@ They are childish and innocent, one could say that they are trapped in time, giv
 Since working with The Showman they have none, but they like you so they are going to help, “Anything for a real wizard! Maybe you could even split me from this dummy!”
 	
 # Items
+
+**_Name_**: Rotten flesh.
+
+**_Description_**: Basic protection chestplate made of the flesh of the enemies. Its pieces have been connected with some type of rope. Poorly made.
+
+**_Stats_**: +20 defense, + 5 velocity.
+
+**_Slot_**: Chestplate
+
+**_Requirements_**: Level 1
+
+**_Way to obtain_**: Crafted
+
+
+**_Name_**: Athlete’s boots.
+
+Description: Boots that belonged to an athlete. used to be the best ones for velocity but now they have been torn apart.
+
+Stats: +10 velocity, +8 evasion.
+
+Slot: Boots
+
+Requirements: Level 1
+
+Way to obtain: Dungeon Loot, House of Terrors.
+
