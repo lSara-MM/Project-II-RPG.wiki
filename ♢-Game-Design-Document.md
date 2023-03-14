@@ -188,14 +188,17 @@ The saved attributes of the game would be:
 
 ## Circus Terrains
 
-* Name: Circus Terrains
-* Encounter: The player enters the level. Describe in detail what will happen.
-* Objectives: What needs to be done to finish the level. Describes what happens when the character achieves his goal.
-* Puzzles:
-* Characters: The Oracle 
-* Enemies: None, this is the hub, not a dungeon
-* Items: None, but here can be used to craft equipment
-* Music and sound FX: Here circus music sounds 
+Name: Circus Terrains
+Encounter: The first time the player enters in this level the guide will show them the circus until the tutorial fight starts.Then the player will be able to road free.
+Objectives: There aren’t any objectives in this level, this is only a hub where you can access all the dungeons and shops to upgrade your party.
+Puzzles: None.
+Characters: The Oracle and Shopkeepers.
+Enemies: Normally none, this is the hub, not a dungeon, but in the tutorial you fight here.
+Items: None, but here can be used to craft equipment
+Music and sound FX: Here circus music sounds
+
+ 
+![terror tent](https://user-images.githubusercontent.com/99949593/225142512-fe962b9a-74ae-44d7-bb24-7fd0600f87a8.png)
 
 
 ## House of Terrors
