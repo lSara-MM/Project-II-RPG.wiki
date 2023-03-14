@@ -115,4 +115,4 @@ This document contains a full description of the user interface designed for our
 ![References 4](https://user-images.githubusercontent.com/93879867/225141252-33b73bd4-6aa8-4b0e-b3e0-6d72a8363fef.jpg)
 
 
-> Click [here](https://github.com/lSara-MM/Project-II-RPG/tree/main/Output/Assets/GUI) to view the UI Assets.
+**> Click [here](https://github.com/lSara-MM/Project-II-RPG/tree/main/Output/Assets/GUI) to view the UI Assets.**
