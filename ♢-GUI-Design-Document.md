@@ -104,3 +104,4 @@ Link Figma: [Flowchart](https://www.figma.com/file/etDTyTf8rXJ0wYG67qUPxD/Untitl
 
 ![References 3](https://user-images.githubusercontent.com/99950345/225112698-0e28fa13-616b-43b2-8870-ecff98faddc4.png)
 
+Click [here](https://github.com/lSara-MM/Project-II-RPG/tree/main/Output/Assets/GUI) to view the UI Assets.
