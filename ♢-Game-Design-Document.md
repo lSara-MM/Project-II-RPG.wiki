@@ -278,13 +278,13 @@ Since working with The Showman they have none, but they like you so they are goi
 
 **_Name_**: Athlete’s boots.
 
-Description: Boots that belonged to an athlete. used to be the best ones for velocity but now they have been torn apart.
+**_Description_**: Boots that belonged to an athlete. used to be the best ones for velocity but now they have been torn apart.
 
-Stats: +10 velocity, +8 evasion.
+**_Stats_**: +10 velocity, +8 evasion.
 
-Slot: Boots
+**_Slot_**: Boots
 
-Requirements: Level 1
+**_Requirements_**: Level 1
 
-Way to obtain: Dungeon Loot, House of Terrors.
+**_Way to obtain_**: Dungeon Loot, House of Terrors.
 
