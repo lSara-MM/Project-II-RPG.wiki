@@ -23,5 +23,10 @@
 
 <br>
 
+| Guillem Aixut Anderiz | Pau Garriga Brotons | Sonia Cristina Ojeda Lanz |
+|---|---|---|
+| Team Lead | Product Owner | Art Design |
+|   Code    |  Game Design  |    Q&A     |
+|    Q&A    | Product Owner | | |  |  |
 
 <br>
