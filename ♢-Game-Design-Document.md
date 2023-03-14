@@ -190,51 +190,66 @@ The saved attributes of the game would be:
 # Characters
 ## Protagonist:
 **Who is he?** 
+
 The rule of communism in the Soviet Union has caused famine and misery to everyone, including our protagonist. No matter where you go, the mood is hostile, no one is trustworthy, and the Cold War certainly does not help. With all this tension and social instability, a little ray of hope in a great sea of darkness appears before the eyes of our protagonist, a great circus has appeared. He has nothing to lose, anything will be better than starving to death.
 
 **What is he like?** 
+
 Having lived for so long in such a horrible and hostile world, our protagonist is wary of people, trying to analyze everything carefully and not trusting anyone, and anything. He is not too friendly, being most of his life alone does not help.
 
 **What is his goal?** 
+
 He is constantly seeking for freedom, but it always slips away. After being recruited at the Circus, and realizing what was going on, his only goal is to escape and tear apart anything in its wake, chaos has taken hold of him.
 
 ## Guide:
 **Who is she?** 
+
 After signing your contract for the Circus, The Showman calls for a person to guide you through the Circus. She is a talented acrobat/Bard, charged with showing you the place, but later on, she will help you to achieve your goal, freedom. We do not know where she comes from, but it is clear that she has lived more time in this circus than outside, since she does not remember any wars, or what cities are.
 
 **What is she like?** 
+
 She is restless and very friendly. She will not stop talking about senseless things, but she can't help it. For her, everything is a game, unable to tell real from not, she assumes that nothing is. When we tell her what is going on in the Circus, she can’t believe it, “The Showman is a sweetheart!” she will say throughout the story.
 
-**What is her goal?**  
+**What is her goal?** 
+ 
 She does not aim for anything really, she just helps us since she does not have anything better to do. She has the idea of recruiting members to create a party.
 
 ## The Showman:
 **Who is he?** 
+
 He calls himself The Showman, he is the boss that makes everything work, no one knows where he gets power, nor food, but he does it so no one dares to ask when their belly is full and their hands busy. In truth, this being is not human, he is a demon, using the fair and the circus to gather the souls of all foolish enough to believe his lies, hoping for a peaceful life without worries. He is not entirely driven by evil, given that his spectacles are the best in the world, thanks to the unnatural powers and skills that he provides to his “employees”. Nonetheless, nothing is free, all who receive the blessings of The Showman end up losing their minds, becoming perfect puppets, transforming into ferocious beasts, or hopefully, dying.	
 
 **What is he like?** 
+
 He has a dark personality, never telling the truth and answering questions with half truths, and yet, he has an aura of positivity around him.
 
 **What is his goal?** 
+
 His goal is to harvest all the souls that he can, but then our protagonist starts becoming a nuisance. Now he wants to end us.
 
 ## Oracle:
 **Who is he?** 
+
 The oracle is merely a fortune teller machine. He is all around the fair, and our protagonist is unable to escape him. He looks alive, and is unbearable. Knows the plans of the protagonist and knows exactly what is going to happen, in the end, he is a fortune teller. You always find him at the entry of each attraction, and there, he will tell you with the most rude words you can imagine what you will find, trying to demoralize and discourage you. You wish to beat him up, but he is a painless machine, and besides, he will help you to prepare for the upcoming battle. He is loyal to his master and will never help you to defeat him, given that he is the one that gave him life, and the only “person” that he helps for free.
 
 **What is he like?** 
+
 He is a despicable machine, always using foul language even when asking for help. He is powerful, and aware of that, can foresee the future, but not always clearly and completely.
 
 **What is his goal?** 
+
 Screw you over and help whoever has the coin.
 
 ## The Twins
 **Who are they?** 
+
 The twins are two brothers that became orphans due to the war. One day when going back home, a bomb fell near them, panic-stricken, they fled escorted by their parents, until they found a police patrol that signaled them to stop running. They did not comply, and so, the parents were shot, but the children kept running away without knowing what just happened. Not long after, tired of all this running around, leaving their breaths as the only sound that could be heard, they realized that they were before a strange fair that looked closed and abandoned, so they entered to wait for their parents. There, they found The Showman, who told them that their parents were no more, offering them a job so that they could join the great family of the Circus, safe from war and those “bad guys” that murdered their parents. With no other outs, they accepted and signed a paper, but they do not remember doing such a thing, in fact, they do not even know that they had parents, or that they were split one from the other.Indeed, thanks to the powers of The Showman now they are one body with the same life.
 
 **What are they like?** 
+
 They are childish and innocent, one could say that they are trapped in time, given that they do not grow up and are always talking about the same topics. Although they are always together, they can not stop fighting each other, “don’t get involved, this is bros stuff” they say at the same time when someone tries to stop them.
 
 **What is their goal?** 
+
 Since working with The Showman they have none, but they like you so they are going to help, “Anything for a real wizard! Maybe you could even split me from this dummy!”
 	
