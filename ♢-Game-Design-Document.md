@@ -238,3 +238,4 @@ They are childish and innocent, one could say that they are trapped in time, giv
 ### **What is their goal?** 
 Since working with The Showman they have none, but they like you so they are going to help, “Anything for a real wizard! Maybe you could even split me from this dummy!”
 	
+# Levels
