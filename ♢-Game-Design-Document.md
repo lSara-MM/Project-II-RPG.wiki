@@ -148,6 +148,28 @@ The first mission will be the tutorial, the second one will be the first dungeon
 Extra 1 → Side Quest → Collect 10 Leather parts (only found in the first dungeon) to make a Leather suit (Item that raises 20 the defense and 5 vel)
 
 ## Controls
+
+Movement controls (except in combat):
+* w→ up
+* s → down
+* a→ left
+* d → right
+
+Interacting controls:
+* e → Talk, take items, enter & exit dungeons, Trade
+
+combat controls:
+* Everything in combat is controlled with the mouse, when you click on it
+
+Gui controls:
+* Inventory → I
+* Map→ M
+* Diary(Mission Guide) → J (Journal)
+* Options → Esc
+
+Exit control:
+* In options → Click Exit
+
 ## Save & Load
 # Levels
 ## House of Terrors
