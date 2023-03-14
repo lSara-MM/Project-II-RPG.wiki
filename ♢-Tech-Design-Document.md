@@ -37,17 +37,75 @@
 11. Test Plan
 
 # Game concept
+
+Our project is a tactical RPG whose main pillar is its combat system, inspired by the combat system of the Darkest Dungeon, in which your objective is to escape from the circus, annihilating everyone who stands in the way, but including on your team those who also want to escape.
+In the game, you will have to overcome certain dungeons to get information about the fair and about the man who hired you, along the way you will find friends, tools and equipment to become stronger, with time and practice you will end up being an expert with your new powers, enough, perhaps, to take on the Showman.
+The main platform that the project will focus on is Windows.
+
 # Development Requirements
+
+These are the main applications we will be using in the different departments.
+For programming, we will use GitHub to share code and Visual Studio to edit code, SDL and Box2D as the main engine libraries. Tiled, for making the xml map.
+For the art department we will use Figma, Photoshop, Piskel and Paint.
+For the audio department we will use mainly Audacity.
+To help ensure the team workflow and update the advancements, we will use Trello.
+And finally for main source information Google.
+
 # Schedule
+
+![Schedule](https://user-images.githubusercontent.com/99950345/225113134-f78aafff-fca5-40b4-9653-508f90593ef7.png)
+
 # Technical Goals
+
+As a team we expect to achieve some goals by the end of the development. We tried to be realistic, as we only have three months to accomplish this.
+Two different dungeons, in which both have a different mechanic that affects the combat, also different level design, enemies and loot. 
+14 characters divided into 5 playable characters, each one will have its own set of abilities and statistics, as well as having a background that justifies why they act the way they do. With these characters, you will be able to fight the 3 different types of enemies, in addition to being able to fight against the two bosses of the two possible dungeons.
+You will be able to craft and find up to 30 different objects in addition to obtaining consumables such as potions.
+
 # Technical Risks
+
+Time is our main dilemma, we expect to accomplish this goals even though we have only one art manager for all the original art we want to make (characters, animations, items, backgrounds, and so on).
+We also have prepared a relatively complex combat system, with so many situations, items and strategy. The risk here resides within the enemies AI and a correct flow for the player. As it is the main game pillar, we must ensure it works finely.
+
 ## Performance budgets
+
+This game must work, at least on college computers, which are built with i7 2700k processor, integrated graphics, and 8GB of RAM DDR3 technology. That is to say a high-end computer from 10 years ago.
+
 # Structure 
 ## Carpets organization
+
+Decide how you are going to organize the carpets of the project, if all the assets are in one carpet or divide them, fx, music, code, etc.
+
+![98](https://user-images.githubusercontent.com/99950345/225113439-c8a447cb-e792-471e-b824-418bf3c16682.png)
+
 ## Naming rules
+
+* All the names in english
+* All the assets and audio need a prefix of their type:
+The music of the first dungeon is Mus_Dungeon_1
+The FX will be FX_FXName
+The spritesheets SS_spritesheetName
+Backgrounds BG_backgroundName
+Items IT_itemName
+Characters CH_characterName
+* Number at the end if they share name:
+The music of the first dungeon is Mus_Dungeon_1
+* Underscore to split the identifier and de number:
+The music of the first dungeon is Mus_Dungeon_1
+
 # Levels 
 ## Tutorial 
+
+The tutorial begins when, while you go to the safe zone, an enemy attacks you, the guide, who accompanied you, teaches you your new powers and how the combat mechanics work, postures, attacks, position exchange, statistics mechanics (speed, life, among others). When you win you continue your way to the safe zone where you find the rest of the team.
+
 ## Town 
+
+The fair is divided into several zones, among them, we have the five dungeons named on the map (house of terrors, beasts, Ferris wheel, carousel, food stall). These dungeons will have a Boss each, as well as various enemies, possible enemies, and loot. Every dungeon is predefined, not random or procedural.
+The Circus, on the other hand, is the last dungeon, where the final Boss is located, your goal as a player.
+The area of the shops is like a nexus, a safe area that allows you to get ready to go to any dungeon later. In this area, you can buy items, forge, sell materials, talk to NPCs, and prepare your inventory as well as your equipment for battle.
+
+![mapa 1](https://user-images.githubusercontent.com/99950345/225113754-911366f8-14d3-412f-a7bd-0da3bccbc1fa.png)
+
 ## Dungeon 1
 # Coding rules
 - All the names must be in English.
