@@ -70,7 +70,21 @@
 
 # Level of Detail
 
+![Art B 5](https://user-images.githubusercontent.com/99950345/225083495-b2eb034e-06c7-47c7-916c-bd4879ac2d84.png)
+
 # Camera
+
+## Camera effects
+
+Shaking, Pumping Out/In and Some image details
+
+## Field Of View
+
+There will be no FOV or change of the camera style. Only the camera scene will be different between exploration and combat
+
+## Transitions
+
+Transitions will be a simple fade-to-black with a zoom in/out
 
 # Colour Palette
 
