@@ -67,9 +67,72 @@ Outside of combat mechanics players can only walk around and interact with other
 During combat , you take turns between your party and the enemies. On your turn you can move to change position, pass your turn or use one of your abilities if they are enabled. During the turns of your party you can use consumable items. (STATS Y EFECTOS DE ESTADO)
 
 ## Objectives
+
+The main goal of the game is to escape the Tent of Terrors by defeating The Showman, the fiend that rules the circus and drives mad all who receive his blessing, including ourselves. 
+In order to do so, we will have to collect the pieces of the key that will give access to the circus, the final dungeon of the game where the player faces the final boss, The Showman. The pieces of the key can be obtained by defeating the boss of each of the dungeons available: House of Terrors, the Menagerie, the Ferris Wheel, Hall of Mirrors and the Carousel. 
+By defeating the bosses of these dungeons you will also rescue NPCs that will aid the player through the journey. These NPCs will create equipment, upgrade it and sell items. They will also give secondary quests to revisit previous dungeons, fighting new foes and fetching some materials, rewarding the player with special equipment.
+
 ## Win/Lose condition
+
+In order to win a fight, the player must defeat all the enemies that he is facing.(si hay opción de huir de combate ponerlo aquí).
+The player will lose if all the party members are killed, which means that the player could win even if the main character is defeated. When the party is wiped, the game will load at the last checkpoint, being the beginning of the dungeon when you talk with the Oracle or a checkpoint (safe room?) in the dungeon itself.
+
 ## Inventory
+
+Expandible limited inventory with min capacity of 10 and max capacity of 20
+Can purchase slots on in-game market : 10 → 15 → 20 → 25 
+each item takes 1 slot
+materials can stack up to 20 on each slot
+characters info shown at the bottom of the inventory, beneath the character image
+
 ## Combat
+
+## Before Combat:
+You can create a team of up to 4 characters of the roster (main character can not be changed). This character can be deployed in 4 different positions, from the farthest to the enemy to the closest they go as follows: (Back-),(-line),(Front-),(-line)].
+Characters can be equipped with items to increase their stats. There are 8 slots: helmet, breast, pants, boots, ring, ring, pendant, bracelet.
+
+
+## Start of Combat:
+At the beginning of combat, you can choose the stance of each of the characters of your party, giving certain benefits depending on your playstyle.
+During combat, characters and enemies get to play depending on speed stat, and the order is kept during combat. If there is a draw, friendly characters will be able to act before the enemies.
+Example:
+P stands for a character that controls the player and E for enemy, the latter differentiates them.
+With the following stats:
+[PA:13],[PB:21],[PC:15],[PD:9] vs [EA:10],[EB:13],[EC:14],[ED:17]
+Turn order would be:
+PB→ED→PC→EC→PA→EB→EA→PD 
+
+## During Combat:
+During each turn of a character controlled by the player, they can choose one of three options: pass the turn, change position with another friendly character or use one of the 4 skills at their disposal. In order to be able to use a skill, it is usually required to be in a certain position. Additionally, at any moment of one character’s turn, an item from the inventory can be used (for instance, a healing potion).
+Attacks are divided into two types: melee and ranged. Whenever a character uses a skill, in order to determine if it lands on the objective, the attacker’s precision is compared to the defender’s dodge stat. If the difference between the two is less than a hundred, the difference between 100 and the value obtained will be the chance to dodge.
+Example:
+110% precision on attack vs 20% dodge -> 110-90=10; 100-90=10% to dodge.
+
+If a character receives damage, damage will be reduced depending on their armor. Attacks also have a chance to be critical, determined by a stat, and the damage done in a critical hit is also determined by another stat.
+There are also status effects, some beneficial(buffs) and others not (debuffs). If a character tries to apply a debuff to another, the latter has a chance to ignore it:
+skill’s precision+attacker’s precision-defender’s resistance
+If this difference is greater than 100, the attack always will apply the status effect. If the difference is not greater than a hundred, the difference between 1’’ and the value obtained will be the chance to apply the status effect.
+Ex:
+70% total precision vs 30% resistance, 70-30 = 40; 100-40=60% chance to resist.
+
+Some buffs: increase stats, heal during a several rounds, increase healing received,
+Some debuffs: reduce stats, poison (damage over each round that is reduced at each round, so if you take 3 in one round, the next one you take 2 and so on), burn (damage over a number of round, does not change), stun (lose actions on next round), blinded (unable to perform ranged attacks during a number of rounds).
+
+## After Combat:
+Allies will gain experience points, leveling up and increasing the base stats. Materials can also be obtained from foes when defeating them.
+
+4 vs 4 Combat style
+Por turnos, el orden se decide por la velocidad de cada personaje / enemigo
+Hay ataques a distancia y ataques a melee
+Algunos ataques pueden (a rellenar)
+El usuario puede usar objetos en medio de una batalla: pociones y otras bebidas
+Cada personaje tiene 4 habilidades que puede usar en su turno
+Cada habilidad solo se puede lanzar desde sus posiciones(ej: una habilidad solo se puede usar si el personaje se encuentra en la 4ta posición)
+Cuando pasas el ratón por encima de una habilidad, se muestra a quien hara efecto y sus especificaciones
+Cuando es el turno de un personaje sus stats se muestran abajo a la derecha
+Los turnos se pueden usar para usar una habilidad o para cambiar de posición
+Los efectos de estado desaparecen al cabo de unos turnos.
+
 ## Missions & Achievements
 ## Controls
 ## Save & Load
