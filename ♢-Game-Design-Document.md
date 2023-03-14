@@ -35,20 +35,30 @@ Resources Management of materials necessary to upgrade the party
 
 In the Soviet Union in the 50s, the Cold War was causing famine and distrust amongst the people.
 Our protagonist, also in this precarious situation, has always dreamed of becoming a wizard, traveling around the world and taking the place of the great Harry Houdini. Nonetheless, reality usually does not match our dreams. In this world, hope was fading, and so was kindness of people. 
+
 In such a dark world, any ray of light could bring back hope, and so it appeared. News was spreading like wildfire, a fair in the Moscow outskirts with a circus, “the best one in the world” , some said.
+
 People were excited, such a ray of light was brighter than the very sun, and they were living in the darkest night. The protagonist, as excited as the others, went for himself to check if it really was real, not to see the show because he could not afford it. A fire lighted inside of him, he wanted to become a real mage, travel around the globe and escape from this hell.
+
 He did not hesitate, with a deck of cards in his pocket, he went directly to the tent. A man was there, with the fanciest clothes he had ever seen, approached our protagonist. Our protagonist explained his dream to this man, and the elegant man invited him to his office.
+
 This strange man called himself The Showman, and said that he was in urgent need of wizards. From nowhere, he pulled a paper and gave a pen to our protagonist, “You only need to sign to get started”. When he said those words, an odd feeling of positivity and hope arose with them, signing hastily with no doubts.
+
 From the door, an acrobat suddenly appeared, with strange yet unbelievable movements and laughing. This acrobat took our protagonist by the arm, saying goodbye to the boss as she left. While going to the caravans where all the workers lived, the acrobat showed him all the fair, not because she had too, but because she just wanted to keep talking.
+
 Just before getting to the caravans, a worker out of his mind and with a crazy look on his face, attacked them. Between giggles, the acrobat tells our protagonist to defend himself with the new powers given by The Showman.
+
 After the fight, the protagonist becomes hostile and wary again. He starts to think that something smells fishy in this place. He tries to escape, but he can not, he is trapped. Something real bad is going on, and tells it to the acrobat, but she shrugs it off and says laughing “The showman is a sweetie!”
 From this moment on he tries to investigate, to know what is going on, and starts to see that people are not willing to talk and simply attack you. 
 The acrobat tells him to create a team to fight The Showman, in a joking way, but some jokes are not for others. Our protagonist will go between attraction, defending himself with his newly acquired powers, figuring out the truth along the way.
+
 Nothing makes sense, the unnatural goes with the insanity of the people, it is not clear to tell right from wrong, although our protagonist can (for now).
+
 After a tough battle, the acrobat who helped our protagonist his very first day in this hellish place dies. She dies when trying to help him, the only person who he has ever trusted. Now not only he seeks freedom and truth, but a burning feeling of revenge is taking hold of him. The Showman will suffer for this. Motivated and stronger than ever, he wants to tear apart everything in its wake, madness is consuming him.
+
 For The Showman this is no longer a game, all the souls he has lost because of our protagonist will be hard to take back. He brought a disease to his marvelous show, and now he has to eradicate it. He will show this true form, a demon, thirsty for blood and souls to feast upon. This last battle will decide the future of both.
 
-## Gameplay, features & mechanics
+# Gameplay, features & mechanics
 
 Tent of Terrors is a tactical dungeon crawling RPG, where using a party of 4 characters (that can be changed) you must explore the dungeons of the carnival where you are trapped to acquire the necessary keys to escape. While exploring the dungeons you can find materials (some of the specific from the dungeon) by killing monsters and looting chests. The materials can be later sold or used to craft armor and weapons to upgrade your team stats. Also in the dungeons you can find other performers of the circus that can be rescued to add to your party and unlock shops on your base.
 
@@ -80,7 +90,7 @@ each item takes 1 slot
 materials can stack up to 20 on each slot
 characters info shown at the bottom of the inventory, beneath the character image
 
-## Combat
+# Combat
 
 ## Before Combat:
 You can create a team of up to 4 characters of the roster (main character can not be changed). This character can be deployed in 4 different positions, from the farthest to the enemy to the closest they go as follows: (Back-),(-line),(Front-),(-line)].
@@ -107,7 +117,7 @@ If a character receives damage, damage will be reduced depending on their armor.
 There are also status effects, some beneficial(buffs) and others not (debuffs). If a character tries to apply a debuff to another, the latter has a chance to ignore it:
 skill’s precision+attacker’s precision-defender’s resistance
 If this difference is greater than 100, the attack always will apply the status effect. If the difference is not greater than a hundred, the difference between 1’’ and the value obtained will be the chance to apply the status effect.
-Ex:
+Example:
 70% total precision vs 30% resistance, 70-30 = 40; 100-40=60% chance to resist.
 
 Some buffs: increase stats, heal during a several rounds, increase healing received,
@@ -115,18 +125,6 @@ Some debuffs: reduce stats, poison (damage over each round that is reduced at ea
 
 ## After Combat:
 Allies will gain experience points, leveling up and increasing the base stats. Materials can also be obtained from foes when defeating them.
-
-* 4 vs 4 Combat style
-* Por turnos, el orden se decide por la velocidad de cada personaje / enemigo
-* Hay ataques a distancia y ataques a melee
-* Algunos ataques pueden (a rellenar)
-* El usuario puede usar objetos en medio de una batalla: pociones y otras bebidas
-* Cada personaje tiene 4 habilidades que puede usar en su turno
-* Cada habilidad solo se puede lanzar desde sus posiciones(ej: una habilidad solo se puede usar si el personaje se encuentra en la 4ta posición)
-* Cuando pasas el ratón por encima de una habilidad, se muestra a quien hara efecto y sus especificaciones
-* Cuando es el turno de un personaje sus stats se muestran abajo a la derecha
-* Los turnos se pueden usar para usar una habilidad o para cambiar de posición
-* Los efectos de estado desaparecen al cabo de unos turnos.
 
 ## Missions & Achievements
 
@@ -142,7 +140,7 @@ The first mission will be the tutorial, the second one will be the first dungeon
 * Rewards: Trade Market Owner / Paladin(o similar)
 Extra 1 → Side Quest → Collect 10 Leather parts (only found in the first dungeon) to make a Leather suit (Item that raises 20 the defense and 5 vel)
 
-## Controls
+# Controls
 
 Movement controls (except in combat):
 * w→ up
@@ -165,7 +163,7 @@ Gui controls:
 Exit control:
 * In options → Click Exit
 
-## Save & Load
+# Save & Load
 
 Outside of dungeons the player can save at any moment the game. On the other hand, when the player enters a dungeon the game is saved automatically upon entering and cannot be saved unless they interact with a checkpoint that can be found in one room of the dungeon or they exit the dungeon. This is done to prevent players from exiting the game if they see a combat is lost to restart the combat.
 
