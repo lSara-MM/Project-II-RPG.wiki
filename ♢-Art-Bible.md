@@ -88,10 +88,20 @@ Transitions will be a simple fade-to-black with a zoom in/out
 
 # Colour Palette
 
+![Art B 6](https://user-images.githubusercontent.com/99950345/225084295-2bbc7000-78ef-469a-8550-f7791e60bbe8.png)
+
 # Environment/Atmosphere
+
+![Art B 7](https://user-images.githubusercontent.com/99950345/225084310-484ea6c3-9c67-4932-9705-887680e33ab6.png)
+
+![Art B 8](https://user-images.githubusercontent.com/99950345/225084323-d309f364-28af-4513-9e0c-307d20e57eb0.png)
 
 # Texture Surface
 
 # User Interface
+
+![Art B 9](https://user-images.githubusercontent.com/99950345/225084585-423994fb-23fa-47ea-b4ca-5d437127a5d1.png)
+
+![Art B 10](https://user-images.githubusercontent.com/99950345/225084607-f8982e84-4087-4051-a611-2b4a326236ee.png)
 
 # Technical Guidelines
