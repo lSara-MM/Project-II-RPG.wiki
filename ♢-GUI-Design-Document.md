@@ -50,6 +50,10 @@ This document contains a full description of the user interface designed for our
 ## Concept Art / Wireframe
 ![Github 2 1](https://user-images.githubusercontent.com/99950345/224703332-0218df07-7b0f-4caa-9290-6ed3bbbbb7ff.png)
 
+# Main Screen
+
+**Currently** our main screen will have no HUD like Undertale.
+
 # Inventory
 ![inventory](https://user-images.githubusercontent.com/93879867/225135097-a6c1a00a-c25a-43fc-9db9-e3f9b8cc6aa5.jpg)
 
