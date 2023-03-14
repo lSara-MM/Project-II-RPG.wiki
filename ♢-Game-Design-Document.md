@@ -171,6 +171,21 @@ Exit control:
 * In options → Click Exit
 
 ## Save & Load
+
+Outside of dungeons the player can save at any moment the game. On the other hand, when the player enters a dungeon the game is saved automatically upon entering and cannot be saved unless they interact with a checkpoint that can be found in one room of the dungeon or they exit the dungeon. This is done to prevent players from exiting the game if they see a combat is lost to restart the combat.
+
+The saved attributes of the game would be:
+* Actual map
+* Position in the map
+* What characters are in the party at the moment
+* All playable characters XP ,level and current HP
+* Items equipped to all unlocked playable character (the ones that are in the party and the ones that aren’t active at the moment)
+* Consumable items in the inventory
+* Money and materials
+* HP
+* If in a dungeon , what enemies have been killed
+* What dungeon bosses have been defeated
+
 # Levels
 ## House of Terrors
 # Game progress (Game flow)
