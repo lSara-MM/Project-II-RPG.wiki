@@ -31,6 +31,7 @@
 * Figma 
 * Trello 
 * Toon Boom Harmony
+* Piskel 
 
 # Delivery protocol
 
