@@ -17,7 +17,7 @@ Based on games like Darkest Dungeon. It will be a fresh experience with memorabl
 
 # Team members
 
-![Group photo]()
+![Group Picture](https://user-images.githubusercontent.com/99950345/228234131-bb4744a6-7592-41b0-9cb1-6c466bd466ae.png)
 
 <br>
 
